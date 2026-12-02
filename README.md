@@ -43,7 +43,7 @@ Save the key in the client's credential store or the environment variable shown 
 
 AceKit's first-run prompt makes the key available only to that installer process; it does not save a persistent credential for later agent sessions. Follow the installed skill's setup instructions and set `ACEDATACLOUD_API_TOKEN` in the environment that launches your agent. For OpenClaw, the [Skills first-run guide](https://github.com/AceDataCloud/Skills#first-run-with-clawhub-and-openclaw) explains its Gateway `.env` setup.
 
-中文：先登录或注册平台，打开通用应用，点击 **API KEY** 右侧的复制按钮，检查权限、余额、有效期与额度限制。只复制 Token 本身，不加 `Bearer `。AceKit 安装时输入的 Key 不会自动保存给之后的 Agent 会话；请按 Skill 文档配置 Agent 的环境变量。
+中文：先登录或注册平台，打开通用应用，点击 **API KEY** 右侧的复制按钮；如需单独管理，也可在 **管理密钥 → 创建** 中建立专用 Key。检查权限、余额、有效期与额度限制。只复制 Token 本身，不加 `Bearer `。AceKit 安装时输入的 Key 不会自动保存给之后的 Agent 会话；请按 Skill 文档配置 Agent 的环境变量。
 
 ## ⚡ Quick start
 
