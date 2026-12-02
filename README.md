@@ -30,7 +30,7 @@
 ## Get your Ace Data Cloud API key
 
 1. Open [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen). Sign in, or register an account first.
-2. Find **General application**. If it has not been created, choose **Initialize General Application**. A general key can use the services available to your account; a dedicated application's key is limited to its service. Check the required service/model access and [current pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen).
+2. Find **General application**. A general key can use the services available to your account; a dedicated application's key is limited to its service. Check the required service/model access and [current pricing](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen).
 3. Copy the **API Key** from the application card, or open **Keys / Manage Keys → Create** to create a separate key for this integration. Give it a recognizable name so you can revoke or rotate it independently.
 4. When creating a key, review **Expiration Time**, **Set Usage Limitation**, and **Allowed APIs**. Enable only the restrictions you need, allow the operations you will call, then click **Create** and copy the token from the key list. Task lookup does not grant permission to submit a generation. Confirm the application's balance can cover your first request; any trial allowance is whatever your account currently displays.
 5. Copy only the token value, without quotation marks, spaces, or `Bearer `. An API Key / API Token field expects this raw value; only a manually configured HTTP `Authorization` header needs the `Bearer ` prefix. A `platform-...` account-management token cannot replace a generation API key.
@@ -43,7 +43,7 @@ Save the key in the client's credential store or the environment variable shown 
 
 AceKit's first-run prompt makes the key available only to that installer process; it does not save a persistent credential for later agent sessions. Follow the installed skill's setup instructions and set `ACEDATACLOUD_API_TOKEN` in the environment that launches your agent. For OpenClaw, the [Skills first-run guide](https://github.com/AceDataCloud/Skills#first-run-with-clawhub-and-openclaw) explains its Gateway `.env` setup.
 
-中文：先登录或注册平台，初始化通用应用，在 **密钥 / 管理密钥 → 创建** 中建立并复制 Key，检查权限、余额、有效期与额度限制。只复制 Token 本身，不加 `Bearer `。AceKit 安装时输入的 Key 不会自动保存给之后的 Agent 会话；请按 Skill 文档配置 Agent 的环境变量。
+中文：先登录或注册平台，打开通用应用，点击 **API KEY** 右侧的复制按钮；如需单独管理，也可在 **管理密钥 → 创建** 中建立专用 Key。检查权限、余额、有效期与额度限制。只复制 Token 本身，不加 `Bearer `。AceKit 安装时输入的 Key 不会自动保存给之后的 Agent 会话；请按 Skill 文档配置 Agent 的环境变量。
 
 ## ⚡ Quick start
 
