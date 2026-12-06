@@ -37,8 +37,6 @@
 
 ![Copy an application API key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/2522b2f57210597af2db866445319334a1677a23/_assets/tutorial/get-api-key-en.png)
 
-![Create a separately named key with optional restrictions](https://raw.githubusercontent.com/AceDataCloud/NanoBananaDify/2522b2f57210597af2db866445319334a1677a23/_assets/tutorial/create-api-key-en.png)
-
 Save the key in the client's credential store or the environment variable shown below. Never put it in a prompt, shared workflow, screenshot, or Git commit. If authentication fails, check the full copied value, application/service access, expiration, usage limit, and balance before creating another key.
 
 AceKit's first-run prompt makes the key available only to that installer process; it does not save a persistent credential for later agent sessions. Follow the installed skill's setup instructions and set `ACEDATACLOUD_API_TOKEN` in the environment that launches your agent. For OpenClaw, the [Skills first-run guide](https://github.com/AceDataCloud/Skills#first-run-with-clawhub-and-openclaw) explains its Gateway `.env` setup.
